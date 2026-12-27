@@ -1,6 +1,6 @@
 # Marwan Emad — Portfolio
 
-Personal portfolio site: dark theme with orange accents, animated intro, services, projects and a "Let's Work Together" contact section.
+Personal portfolio site: dark theme with orange accents, animated intro, services, three featured projects and a contact section.
 
 ## Run it
 
@@ -12,24 +12,36 @@ npx serve .
 
 ## Deploy
 
-Works as-is on GitHub Pages, Netlify, Vercel or Firebase Hosting. For GitHub Pages: Settings → Pages → Deploy from branch → `main`.
+Live on GitHub Pages: **https://marwan3mad2000-boop.github.io/portfolio/**
+Pages serves `main` from the repo root, so a push is a deploy.
 
-## Before you share it — fill these in
+## Featured projects
 
-Search the code for `TODO`:
+The three cards in `#projects` are full-stack systems, each with its own repo:
 
-1. **Email** — replace `you@example.com` with your real email (3 places in `index.html`).
-2. **LinkedIn** — replace the `#` href on the LinkedIn button with your profile URL.
-3. **CV** — add your CV as `cv.pdf` in this folder (the Download CV button points to it), or change the link.
-4. **Projects** — the three project cards are placeholders. Swap in your real projects (title, description, link).
+| Card | Repo | Stack |
+| --- | --- | --- |
+| نظام حضور وغياب مدرسة | [school-attendance-system](https://github.com/marwan3mad2000-boop/school-attendance-system) | React + Express + SQLite |
+| نظام أوردرات مطعم | [restaurant-ordering](https://github.com/marwan3mad2000-boop/restaurant-ordering) | React + Express + SQLite |
+| نظام حجز مواعيد عيادة | [clinic-booking](https://github.com/marwan3mad2000-boop/clinic-booking) | React + Express + SQLite |
+
+Card screenshots live in `assets/projects/<project>/` — cropped to 16:10 from the originals in each project's `screenshots/` folder. To swap one, replace the file with another 1200×750 JPEG and keep the same name.
+
+Card copy is Egyptian Arabic and the blocks are `dir="rtl"`; the rest of the page stays English. The Arabic headings use the Cairo webfont.
 
 ## Structure
 
 ```
 index.html      all content and sections
-style.css       theme, layout, animations
+style.css       theme, layout, animations, project cards
 script.js       intro overlay, mouse glow, scroll reveals
-assets/         photos and images
+assets/         photos, embedded photo fallback, project screenshots
 ```
 
-GitHub and WhatsApp buttons are already wired to your real accounts.
+## Still to fill in
+
+1. **CV** — the Download CV button was removed because `cv.pdf` isn't in the repo. Add the file and the button back if you want it.
+2. **LinkedIn** — there's no LinkedIn link; add one to the contact grid if you make a profile.
+3. **Live demos** — the projects link to GitHub only. If any of them gets hosted (Railway, Render, Fly), add a second link on its card.
+
+GitHub and WhatsApp buttons are wired to the real accounts, and the email is `marwan3mad2000@gmail.com`.
